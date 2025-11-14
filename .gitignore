@@ -1,0 +1,116 @@
+# Surfshark SOCKS5 Proxy - Git Ignore File
+
+# ======================
+# SECURITY - NEVER COMMIT
+# ======================
+# Surfshark login credentials (CRITICAL - contains username/password)
+credentials.txt
+*.credentials
+auth.txt
+login.txt
+
+# VPN configuration files (user-specific)
+*.ovpn
+!*.ovpn.example
+
+# VPN configuration backup files
+*.ovpn.backup
+*.ovpn.orig
+
+# ======================
+# DOCKER & CONTAINERS
+# ======================
+# Docker build cache
+.dockerignore.bak
+
+# ======================
+# TEMPORARY & TEST FILES
+# ======================
+# Speed test temporary files
+test*.tmp
+speed_test*.tmp
+direct_test.tmp
+*.test
+
+# Log files
+*.log
+logs/
+*.out
+
+# ======================
+# DEVELOPMENT FILES
+# ======================
+# IDE and editor files
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ======================
+# PYTHON
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# ======================
+# BACKUP FILES
+# ======================
+*.bak
+*.backup
+*.old
+*.orig
+
+# ======================
+# RUNTIME FILES
+# ======================
+# Process IDs
+*.pid
+
+# Sockets
+*.sock
+
+# ======================
+# EXAMPLE/TEMPLATE NOTICE
+# ======================
+# To use this project:
+# 1. Copy credentials.txt.example to credentials.txt
+# 2. Add your Surfshark username and password to credentials.txt
+# 3. Never commit credentials.txt to version control
